@@ -1,0 +1,10 @@
+node_modules
+# build outputs
+dist/
+build/
+out/
+
+# media
+*.mp4
+*.mov
+*.avi
